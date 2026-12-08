@@ -1,0 +1,561 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0b0c0d;
+  --gunmetal: #16181a;
+  --panel: #1e2124;
+  --line: #2c3034;
+  --text: #e8e6e1;
+  --muted: #8a8f94;
+  --od: #4b5320;
+  --coyote: #81613c;
+  --signal: #feed01;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-gunmetal: var(--gunmetal);
+  --color-panel: var(--panel);
+  --color-line: var(--line);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-od: var(--od);
+  --color-coyote: var(--coyote);
+  --color-signal: var(--signal);
+  --font-sans: var(--font-inter), "Inter", sans-serif;
+  --font-mono: var(--font-jetbrains), "JetBrains Mono", ui-monospace, monospace;
+  --font-display: var(--font-saira), "Saira Stencil One", sans-serif;
+}
+
+html {
+  background: var(--bg);
+  scroll-behavior: auto;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--signal);
+  color: var(--bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--signal);
+  outline-offset: 3px;
+}
+
+.jp {
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", "Yu Gothic", "Noto Serif JP", serif;
+}
+
+.tech-grid {
+  background-image:
+    linear-gradient(to right, color-mix(in srgb, var(--line) 85%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--line) 85%, transparent) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: radial-gradient(ellipse at center, #000 12%, transparent 78%);
+  opacity: 0.7;
+}
+
+.hero-stage {
+  background:
+    radial-gradient(ellipse 58% 48% at 50% 46%, var(--gunmetal), transparent 72%),
+    var(--bg);
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: 0;
+  z-index: 80;
+  transform: translateY(-140%);
+  background: var(--signal);
+  color: var(--bg);
+  padding: 0.65rem 0.9rem;
+  font-family: var(--font-jetbrains), monospace;
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.skip-link:focus {
+  transform: translateY(1rem);
+}
+
+.reticle {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  translate: -50% -50%;
+}
+
+.reticle.is-locked {
+  width: 14px;
+  height: 14px;
+}
+
+.reticle-arm {
+  position: absolute;
+  background: var(--text);
+}
+
+.reticle.is-locked .reticle-arm {
+  background: var(--signal);
+}
+
+.reticle-arm.up,
+.reticle-arm.down {
+  left: 50%;
+  width: 1px;
+  height: 38%;
+}
+
+.reticle-arm.up {
+  top: 0;
+}
+
+.reticle-arm.down {
+  bottom: 0;
+}
+
+.reticle-arm.left,
+.reticle-arm.right {
+  top: 50%;
+  height: 1px;
+  width: 38%;
+}
+
+.reticle-arm.left {
+  left: 0;
+}
+
+.reticle-arm.right {
+  right: 0;
+}
+
+.icon-draw > * {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+}
+
+.icon-draw.is-hidden > * {
+  stroke-dashoffset: 1;
+}
+
+.icon-draw.is-drawn > * {
+  stroke-dashoffset: 0;
+  transition: stroke-dashoffset 600ms cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+@keyframes icon-redraw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.group:hover .icon-hover > *,
+.group:focus-visible .icon-hover > * {
+  animation: icon-redraw 600ms cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+.product-field {
+  background: #f2f1ee;
+}
+
+.quiz-step {
+  animation: quiz-in 420ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@keyframes quiz-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .quiz-step {
+    animation: none;
+  }
+
+  .tilt-card .tilt-target {
+    transform: none;
+  }
+}
+
+.tilt-target {
+  transform: perspective(900px) rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg));
+  transition: transform 600ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.tilt-card.is-tilting .tilt-target {
+  transition-duration: 120ms;
+}
+
+.tilt-glare {
+  opacity: 0;
+  background: radial-gradient(
+    circle at var(--glare-x, 50%) var(--glare-y, 50%),
+    rgb(255 255 255 / 0.55),
+    transparent 46%
+  );
+  mix-blend-mode: soft-light;
+  transition: opacity 400ms ease-out;
+}
+
+.tilt-card.is-tilting .tilt-glare {
+  opacity: 1;
+}
+
+.product-shadow {
+  background: radial-gradient(ellipse at center, rgb(0 0 0 / 0.22), transparent 70%);
+}
+
+.cam-scanlines {
+  background: repeating-linear-gradient(
+    to bottom,
+    rgb(255 255 255 / 0.9) 0,
+    rgb(255 255 255 / 0.9) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+  opacity: 0.04;
+}
+
+.cam-vignette {
+  background: radial-gradient(ellipse 75% 70% at 50% 50%, transparent 55%, rgb(0 0 0 / 0.75) 100%);
+}
+
+.cam-cool {
+  background: #3d5d7c;
+  mix-blend-mode: soft-light;
+  opacity: 0.35;
+}
+
+.cam-footage {
+  filter: saturate(0.75) contrast(1.08);
+}
+
+.tac-base,
+.tac-fade,
+.tac-rings,
+.tac-ring-label,
+.tac-bus,
+.tac-target,
+.tac-radar {
+  opacity: 0;
+}
+
+.tac-draw {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+}
+
+.tac-route {
+  opacity: 0;
+}
+
+.tac-scan {
+  opacity: 0;
+  background: linear-gradient(to bottom, transparent, rgb(254 237 1 / 0.12) 85%, rgb(254 237 1 / 0.45) 100%);
+}
+
+.tac-sweep {
+  position: absolute;
+  width: min(1400px, 240vw);
+  aspect-ratio: 1;
+  left: 0;
+  top: 0;
+  translate: -50% -50%;
+  border-radius: 50%;
+  background: conic-gradient(from 0deg, rgb(254 237 1 / 0.16), rgb(254 237 1 / 0) 55deg, transparent 360deg);
+  mask-image: radial-gradient(circle, #000 35%, transparent 70%);
+  -webkit-mask-image: radial-gradient(circle, #000 35%, transparent 70%);
+  will-change: transform;
+  animation: tac-spin 6s linear infinite paused;
+}
+
+.tac-map.is-live .tac-base {
+  animation: tac-in 900ms ease-out forwards;
+}
+
+.tac-wide,
+.tac-wide-mark {
+  opacity: 0;
+}
+
+.tac-wide-route {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+}
+
+.tac-map.is-mission .tac-wide {
+  animation: tac-in 300ms ease-out forwards;
+}
+
+.tac-map.is-mission .tac-wide-route {
+  animation: tac-draw 2000ms cubic-bezier(0.65, 0, 0.35, 1) 300ms forwards;
+}
+
+.tac-map.is-mission .tac-wide-mark {
+  animation: tac-in 300ms ease-out 200ms forwards;
+}
+
+.tac-map.is-mission .tac-wide-mark-late {
+  animation-delay: 2200ms;
+}
+
+.tac-map.is-live .tac-wide {
+  will-change: transform, opacity;
+  animation: tac-zoom-out 1000ms cubic-bezier(0.6, 0, 0.2, 1) forwards;
+}
+
+.tac-map.is-live .tac-wide-route {
+  stroke-dashoffset: 0;
+}
+
+.tac-map.is-live .tac-wide-mark {
+  opacity: 1;
+}
+
+.tac-map.is-live .tac-detail {
+  will-change: transform;
+  animation: tac-zoom-in 1000ms cubic-bezier(0.6, 0, 0.2, 1);
+}
+
+@keyframes tac-zoom-out {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(var(--tac-zoom-to, 3.5));
+  }
+}
+
+@keyframes tac-zoom-in {
+  from {
+    opacity: 0;
+    transform: scale(var(--tac-zoom-from, 0.3));
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.tac-map.is-mission .tac-scan,
+.tac-map.is-live .tac-scan {
+  animation: tac-scan 1600ms cubic-bezier(0.4, 0, 0.2, 1) 100ms forwards;
+}
+
+.tac-map.is-live .tac-draw {
+  animation: tac-draw 1300ms cubic-bezier(0.65, 0, 0.35, 1) forwards;
+}
+
+.tac-map.is-live .tac-fade {
+  animation: tac-in 900ms ease-out 1300ms forwards;
+}
+
+.tac-map.is-live .tac-rings {
+  transform-box: fill-box;
+  transform-origin: 50% 50%;
+  animation: tac-rings 900ms cubic-bezier(0.2, 0.8, 0.2, 1) 1700ms forwards;
+}
+
+.tac-map.is-live .tac-ring-label {
+  animation: tac-in 400ms ease-out 2300ms forwards;
+}
+
+.tac-map.is-live .tac-radar {
+  animation: tac-in 600ms ease-out 1900ms forwards;
+}
+
+.tac-map.is-live .tac-target {
+  animation: tac-drop 600ms cubic-bezier(0.2, 0.9, 0.2, 1.2) 2100ms forwards;
+}
+
+.tac-map.is-live .tac-bus {
+  animation: tac-in 400ms ease-out 2500ms forwards;
+}
+
+.tac-map.is-live .tac-route {
+  animation:
+    tac-in 400ms ease-out 2600ms forwards,
+    tac-flow 1.2s linear 2600ms infinite paused;
+}
+
+.tac-map.is-running .tac-sweep,
+.tac-map.is-running .tac-pulse,
+.tac-map.is-running .tac-blink {
+  animation-play-state: running;
+}
+
+.tac-map.is-live.is-running .tac-route {
+  animation-play-state: running, running;
+}
+
+.tac-pulse {
+  animation: tac-pulse 1.8s ease-out infinite paused;
+}
+
+.tac-blink {
+  animation: rec-blink 1.4s steps(1) infinite paused;
+}
+
+@keyframes tac-in {
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes tac-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes tac-rings {
+  from {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes tac-drop {
+  from {
+    opacity: 0;
+    transform: scale(2.2);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes tac-scan {
+  0% {
+    opacity: 1;
+    transform: translateY(-100%);
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+}
+
+@keyframes tac-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes tac-pulse {
+  from {
+    opacity: 0.9;
+    transform: scale(0.6);
+  }
+  to {
+    opacity: 0;
+    transform: scale(2.4);
+  }
+}
+
+@keyframes tac-flow {
+  to {
+    stroke-dashoffset: -40;
+  }
+}
+
+@keyframes rec-blink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0.15;
+  }
+}
+
+.rec-dot {
+  animation: rec-blink 1.2s steps(1) infinite;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  html.has-crosshair,
+  html.has-crosshair * {
+    cursor: none !important;
+  }
+
+  html.has-crosshair input,
+  html.has-crosshair textarea {
+    cursor: text !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .icon-draw > *,
+  .icon-draw.is-hidden > *,
+  .icon-draw.is-drawn > * {
+    stroke-dashoffset: 0;
+    transition: none;
+  }
+
+  .group:hover .icon-hover > *,
+  .group:focus-visible .icon-hover > * {
+    animation: none;
+  }
+
+  .rec-dot {
+    animation: none;
+  }
+
+  .tac-map .tac-base,
+  .tac-map .tac-fade,
+  .tac-map .tac-rings,
+  .tac-map .tac-ring-label,
+  .tac-map .tac-bus,
+  .tac-map .tac-target,
+  .tac-map .tac-radar,
+  .tac-map .tac-route {
+    opacity: 1;
+    animation: none !important;
+  }
+
+  .tac-map .tac-draw {
+    stroke-dashoffset: 0;
+    animation: none !important;
+  }
+
+  .tac-map .tac-scan,
+  .tac-map .tac-pulse {
+    display: none;
+  }
+
+  .tac-map .tac-sweep,
+  .tac-map .tac-blink,
+  .tac-map .tac-detail {
+    animation: none !important;
+  }
+}

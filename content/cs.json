@@ -1,0 +1,545 @@
+{
+  "locale": "cs",
+  "meta": {
+    "title": "Tokyo Marui CZ · Přesnost z Tokia od roku 1965",
+    "description": "Informační stránka značky Tokyo Marui pro Českou republiku. Novinky, technologie a výbava. Výhradní distributor ANAREUS, každý produkt vede na anareus.cz."
+  },
+  "brand": {
+    "wordmark": "TOKYO MARUI",
+    "claim": "Přesnost z Tokia od roku 1965",
+    "badge": "Výhradní distributor pro ČR · ANAREUS",
+    "jpWordmark": "東京マルイ",
+    "jpPrecision": "精密",
+    "jpKatakana": "トーキョーマルイ"
+  },
+  "cta": {
+    "buy": "Koupit na Anareus",
+    "browse": "Prohlédnout novinky",
+    "catalog": "Celá nabídka Tokyo Marui na Anareus",
+    "main": "Nakoupit u distributora ANAREUS"
+  },
+  "sound": {
+    "on": "ON",
+    "off": "OFF",
+    "hint": "Zvuk je ve výchozím stavu vypnutý. Soubor cvaknutí závěru dodá klient."
+  },
+  "nav": [
+    {
+      "href": "#znacka",
+      "label": "Značka"
+    },
+    {
+      "href": "#novinky",
+      "label": "Novinky"
+    },
+    {
+      "href": "#technologie",
+      "label": "Technologie"
+    },
+    {
+      "href": "#vyber",
+      "label": "Výběr"
+    },
+    {
+      "href": "#vycvik",
+      "label": "Výcvik"
+    },
+    {
+      "href": "#vybava",
+      "label": "Výbava"
+    },
+    {
+      "href": "#prodejna",
+      "label": "Prodejna"
+    }
+  ],
+  "links": {
+    "catalog": "https://www.anareus.cz/cs/7_tokyo-marui",
+    "guns": "https://www.anareus.cz/cs/111-airsoftove-zbrane",
+    "home": "https://www.anareus.cz/"
+  },
+  "boot": {
+    "label": "INITIALIZING · TOKYO MARUI CZ"
+  },
+  "hero": {
+    "id": "hero",
+    "campaign": "hero",
+    "imageAlt": "Tokyo Marui M870 Wood Stock Type, detail pouzdra závěru",
+    "outro": "Novinky 2026",
+    "outroTodo": true,
+    "hud": {
+      "barrel": "Hlaveň dosedá do pouzdra závěru.",
+      "pump": "Předpažbí natahuje mechanismus.",
+      "spread": "Tři kuličky v jednom sledu.",
+      "shots": "3",
+      "perShot": "6",
+      "shotUnit": "RAN / VÝSTŘEL"
+    }
+  },
+  "about": {
+    "id": "znacka",
+    "index": "02",
+    "code": "Značka",
+    "title": "Tokyo Marui",
+    "lead": "Tokyo Marui je japonský výrobce airsoftových replik z Tokia. Značka staví na přesném zpracování, systému hop-up a vlastním vývoji pohonů na plyn, elektřinu i ruční natažení. V České republice ji výhradně zastupuje ANAREUS.",
+    "leadTodo": true,
+    "timelineLabel": "Historie značky",
+    "milestones": [
+      {
+        "year": "1965",
+        "title": "Založení",
+        "text": "Značka vzniká v Tokiu.",
+        "icon": "factory",
+        "todo": true
+      },
+      {
+        "year": "1985",
+        "title": "Airsoft",
+        "text": "Vstup mezi výrobce airsoftových replik.",
+        "icon": "crosshair",
+        "todo": true
+      },
+      {
+        "year": "1990",
+        "title": "Hop-up",
+        "text": "Systém, který drží dráhu kuličky.",
+        "icon": "target",
+        "todo": true
+      },
+      {
+        "year": "2000",
+        "title": "Pohon",
+        "text": "Elektrické AEG a plynový blowback vedle sebe.",
+        "icon": "cog",
+        "todo": true
+      },
+      {
+        "year": "2012",
+        "title": "Recoil Shock",
+        "text": "Next Generation s pohybem závěru.",
+        "icon": "zap",
+        "todo": true
+      },
+      {
+        "year": "dnes",
+        "title": "Česko",
+        "text": "Výhradní distribuce pro ČR přes ANAREUS.",
+        "icon": "award",
+        "todo": true
+      }
+    ]
+  },
+  "news": {
+    "id": "novinky",
+    "index": "03",
+    "code": "Novinky",
+    "title": "Novinky",
+    "lead": "Nové a vybrané modely v nabídce ANAREUS. Celá karta otevře produkt.",
+    "campaign": "produkty",
+    "badge": "Novinka",
+    "stock": {
+      "in": "Skladem",
+      "soon": "Na cestě"
+    },
+    "specs": {
+      "length": "Délka",
+      "weight": "Hmotnost",
+      "capacity": "Zásobník",
+      "power": "Pohon"
+    }
+  },
+  "technology": {
+    "id": "technologie",
+    "index": "04",
+    "code": "Technologie",
+    "title": "Technologie",
+    "lead": "Čtyři způsoby, jak replika pracuje.",
+    "campaign": "technologie",
+    "cta": "Airsoftové zbraně",
+    "cards": [
+      {
+        "id": "gbb",
+        "name": "GBB",
+        "full": "Plynový blowback",
+        "text": "Závěr při výstřelu cukne dozadu. Plyn je v zásobníku.",
+        "todo": true
+      },
+      {
+        "id": "aeg",
+        "name": "AEG",
+        "full": "Elektrické",
+        "text": "Motor a převody na baterii. Pro dlouhé hry.",
+        "todo": true
+      },
+      {
+        "id": "ngr",
+        "name": "Next Generation",
+        "full": "Recoil Shock",
+        "text": "Elektrika s pohybem závěru a zpětným rázem.",
+        "todo": true
+      },
+      {
+        "id": "air",
+        "name": "Air",
+        "full": "Manuální",
+        "text": "Natažení rukou a pružina. Bez baterie i plynu.",
+        "todo": true
+      }
+    ]
+  },
+  "quiz": {
+    "id": "vyber",
+    "index": "05",
+    "code": "Výběr",
+    "title": "Najdi svou repliku",
+    "lead": "Tři otázky a víš, kterou repliku Tokyo Marui si jít prohlédnout k ANAREUS.",
+    "campaign": "vyber",
+    "questions": [
+      {
+        "id": "kind",
+        "prompt": "Co chceš držet v ruce?",
+        "options": [
+          {
+            "id": "pistol",
+            "label": "Pistoli",
+            "hint": "Kompaktní, do budov a jako záloha."
+          },
+          {
+            "id": "rifle",
+            "label": "Dlouhou zbraň",
+            "hint": "Puška na otevřený terén a delší dostřel."
+          }
+        ]
+      },
+      {
+        "id": "drive",
+        "prompt": "Jaký pohon ti sedí?",
+        "options": [
+          {
+            "id": "gas",
+            "label": "Plyn",
+            "hint": "Zpětný ráz a pohyb závěru jako u skutečné zbraně."
+          },
+          {
+            "id": "electric",
+            "label": "Elektrika",
+            "hint": "Baterie, stálý výkon, nejčastější volba na hru."
+          },
+          {
+            "id": "manual",
+            "label": "Ruční natažení",
+            "hint": "Pružina a závěr, přesnost odstřelovače."
+          }
+        ]
+      },
+      {
+        "id": "age",
+        "prompt": "Kolik ti je?",
+        "options": [
+          {
+            "id": "adult",
+            "label": "18 a víc",
+            "hint": "Repliky s plným výkonem."
+          },
+          {
+            "id": "youth",
+            "label": "Méně než 18",
+            "hint": "Řada R s nižším výkonem, od 14 let."
+          }
+        ]
+      }
+    ],
+    "step": "Otázka",
+    "of": "z",
+    "back": "Zpět",
+    "restart": "Začít znovu",
+    "result": "Doporučení",
+    "alt": "Další tipy",
+    "cta": "Zobrazit u ANAREUS",
+    "youthNote": "Pro hráče do 18 let doporučujeme řadu R s nižším výkonem. Tahle pistole je od 14 let, ať už jsi chtěl cokoli jiného.",
+    "fallback": {
+      "electric": {
+        "title": "Elektrické repliky Tokyo Marui",
+        "text": "Elektrické zbraně v novinkách nemáme, ale v katalogu Tokyo Marui u ANAREUS jich je dost. Na prodejně poradí s výběrem.",
+        "cta": "Katalog Tokyo Marui"
+      },
+      "generic": {
+        "title": "Celý sortiment Tokyo Marui",
+        "text": "Na tuhle kombinaci nemáme v novinkách tip. Celý sortiment najdeš v katalogu ANAREUS.",
+        "cta": "Katalog Tokyo Marui"
+      }
+    }
+  },
+  "vycvik": {
+    "id": "vycvik",
+    "index": "06",
+    "code": "Výcvik",
+    "title": "Výcvik",
+    "campaign": "vycvik",
+    "frames": 284,
+    "todo": true,
+    "camera": "CAM 04 · TRAINING HALL",
+    "rec": "REC",
+    "timestamp": "2026-12-07T22:40:13",
+    "exposure": "ISO 3200 · 1/50",
+    "imageAlt": "Záznam z kamery: zásahy tří kuliček v terči ve výcvikové hale",
+    "poster": "/sequences/m870-hala/desktop-2x/frame_0284.webp",
+    "cuts": [
+      136,
+      201
+    ],
+    "phases": [
+      {
+        "from": 1,
+        "to": 50,
+        "code": "SEC-T · LIGHTS ON",
+        "text": "Výcviková hala. 22:40."
+      },
+      {
+        "from": 51,
+        "to": 103,
+        "code": "ARMORY",
+        "text": "Uloženo pod zámkem."
+      },
+      {
+        "from": 104,
+        "to": 135,
+        "code": "UNLOCK",
+        "text": "M870 Wood Stock Type"
+      },
+      {
+        "from": 136,
+        "to": 200,
+        "code": "BENCH REST",
+        "text": "Tři kuličky na jeden výstřel."
+      },
+      {
+        "from": 201,
+        "to": 246,
+        "code": "IMPACT · 13 M",
+        "text": "Plyn. Bez zpětného rázu. Bez záblesku."
+      },
+      {
+        "from": 247,
+        "to": 284,
+        "code": "3 / 3 HITS",
+        "text": "Tři zásahy v terči.",
+        "cta": true
+      }
+    ],
+    "specs": {
+      "code": "M870 · Target data",
+      "from": 104,
+      "source": "https://www.tokyo-marui.co.jp/products/gas/gasshot_grenade/414",
+      "rows": [
+        {
+          "label": "Délka",
+          "value": 954,
+          "unit": "mm"
+        },
+        {
+          "label": "Hlaveň",
+          "value": 260,
+          "unit": "mm"
+        },
+        {
+          "label": "Hmotnost",
+          "value": 2660,
+          "unit": "g"
+        },
+        {
+          "label": "Zásobník",
+          "value": 30,
+          "unit": "BB"
+        },
+        {
+          "label": "Na výstřel",
+          "text": "3 / 6 BB"
+        },
+        {
+          "label": "Pohon",
+          "text": "Plyn · 6 mm"
+        }
+      ]
+    }
+  },
+  "gear": {
+    "id": "vybava",
+    "index": "07",
+    "code": "Výbava",
+    "title": "Výbava a díly",
+    "lead": "Zásobníky, kuličky, díly a příslušenství. Proč nakupovat přes distributora, ještě potvrdí ANAREUS.",
+    "campaign": "vybava",
+    "reasonsTitle": "Proč přes distributora",
+    "categories": [
+      {
+        "name": "Zásobníky",
+        "icon": "layers",
+        "href": "https://www.anareus.cz/cs/119-zasobniky-a-dalsi"
+      },
+      {
+        "name": "Kuličky a plyny",
+        "icon": "circle-dot",
+        "href": "https://www.anareus.cz/cs/112-kulicky-a-plyny"
+      },
+      {
+        "name": "Upgrade díly",
+        "icon": "settings",
+        "href": "https://www.anareus.cz/cs/113-nahradni-a-upgrade-dily"
+      },
+      {
+        "name": "Příslušenství",
+        "icon": "puzzle",
+        "href": "https://www.anareus.cz/cs/116-prislusenstvi-zbrani"
+      }
+    ],
+    "reasons": [
+      {
+        "title": "Originál",
+        "text": "Zboží z oficiální distribuce.",
+        "icon": "badge-check",
+        "todo": true
+      },
+      {
+        "title": "Záruka",
+        "text": "Reklamace řeší distributor v České republice.",
+        "icon": "shield",
+        "todo": true
+      },
+      {
+        "title": "Servis",
+        "text": "Seřízení a opravy bez odesílání do Japonska.",
+        "icon": "wrench",
+        "todo": true
+      },
+      {
+        "title": "Díly skladem",
+        "text": "Náhradní a upgrade díly k vyzvednutí v ČR.",
+        "icon": "package",
+        "todo": true
+      }
+    ]
+  },
+  "footer": {
+    "age": "Airsoftové repliky nejsou hračky. Prodej a použití dle platných předpisů; věkovou hranici upřesní distributor.",
+    "ageTodo": true,
+    "campaign": "paticka",
+    "homeLabel": "anareus.cz",
+    "contacts": [
+      {
+        "label": "Prodejna",
+        "value": "U Pejřárny 1043/4B, Praha 4"
+      },
+      {
+        "label": "Telefon",
+        "value": "+420 224 941 352",
+        "tel": "tel:+420224941352"
+      },
+      {
+        "label": "E-mail",
+        "value": "airsoft@anareus.cz",
+        "mail": "mailto:airsoft@anareus.cz"
+      },
+      {
+        "label": "Web",
+        "value": "anareus.cz",
+        "href": "https://www.anareus.cz/"
+      }
+    ],
+    "company": "ANAREUS CZ, s.r.o. · IČ 25779613 · Feřtekova 541/19, 181 00 Praha 8",
+    "socials": [
+      {
+        "label": "Instagram",
+        "href": "https://www.instagram.com/anareus_cz/"
+      },
+      {
+        "label": "Facebook",
+        "href": "https://www.facebook.com/anareus.cz/"
+      },
+      {
+        "label": "YouTube",
+        "href": "https://www.youtube.com/channel/UC27MtNdiYdow54szQ8xNgaA"
+      },
+      {
+        "label": "TikTok",
+        "href": "https://www.tiktok.com/@anareus_cz"
+      }
+    ]
+  },
+  "store": {
+    "id": "prodejna",
+    "index": "08",
+    "code": "Prodejna",
+    "title": "Prodejna Praha 4",
+    "lead": "Největší airsoftová prodejna v ČR stojí přímo u skladu ANAREUS. Repliky Tokyo Marui si tu vezmeš do ruky a odneseš rovnou domů.",
+    "source": "https://www.anareus.cz/cs/content/1-kontakty",
+    "address": "U Pejřárny 1043/4B",
+    "city": "142 00 Praha 4",
+    "lat": 50.0117886,
+    "lon": 14.4598653,
+    "gps": "50.0117886 N · 14.4598653 E",
+    "hours": [
+      {
+        "label": "Prodejna",
+        "value": "Po–Pá 12:00–18:00"
+      },
+      {
+        "label": "Zákaznická podpora",
+        "value": "Po–Pá 8:00–17:00"
+      }
+    ],
+    "hoursNote": "Svátky a změny otevírací doby jsou na stránce Kontakty.",
+    "phone": "+420 224 941 352",
+    "phoneHref": "tel:+420224941352",
+    "email": "airsoft@anareus.cz",
+    "transit": [
+      {
+        "label": "MHD",
+        "value": "Bus 113 z metra Kačerov, 9 minut do zastávky Jalodvorská."
+      },
+      {
+        "label": "Autem",
+        "value": "6 minut z D1, Jižní spojky i D0. Velké parkoviště u prodejny."
+      }
+    ],
+    "company": "ANAREUS CZ, s.r.o. · IČ 25779613 · DIČ CZ25779613",
+    "cta": "Kontakty a cesta na Anareus",
+    "campaign": "prodejna",
+    "map": {
+      "store": "ANAREUS · PRODEJNA",
+      "bus": "BUS 113 · JALODVORSKÁ",
+      "grid": "SECTOR PRAHA 4 · LIBUŠ",
+      "attribution": "Mapová data © přispěvatelé OpenStreetMap",
+      "label": "Mapa okolí prodejny ANAREUS, U Pejřárny 1043/4B, Praha 4",
+      "metro": "METRO C · KAČEROV",
+      "replay": "Přehrát misi",
+      "brief": [
+        {
+          "label": "Mise",
+          "value": "Nákup repliky"
+        },
+        {
+          "label": "Start",
+          "value": "Metro C · Kačerov"
+        },
+        {
+          "label": "Trasa",
+          "value": "Bus 113 → Jalodvorská · 9 min"
+        },
+        {
+          "label": "Cíl",
+          "value": "ANAREUS · U Pejřárny 1043/4B"
+        }
+      ]
+    }
+  },
+  "notFound": {
+    "code": "404 · MISS",
+    "title": "Cíl nenalezen",
+    "lead": "Tahle souřadnice v sektoru není. Buď překlep, stará záložka, nebo jsi prostě minul.",
+    "home": "Zpátky na základnu",
+    "news": "Novinky 2026",
+    "status": "CAM 404 · TARGET LOST",
+    "catalog": "Katalog ANAREUS"
+  }
+}
